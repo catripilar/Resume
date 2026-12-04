@@ -4,54 +4,119 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catripilar's Resume</title>
+    <title>Thales Polidoro (Catripilar): Full-Stack &amp; Blockchain Engineer</title>
+    <meta name="description" content="Resume of Thales Polidoro: full-stack and blockchain engineer (Rust, TypeScript, Go, Solidity) working across Web2 and Web3. Currículo em português disponível.">
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <div class="theme-toggle">
-        <button id="toggleButton">Switch to Dark Mode</button>
+<body data-lang="en">
+    <div class="controls">
+        <button id="langToggle" type="button" aria-label="Mudar para português">Português</button>
+        <button id="toggleButton" type="button">Switch to Dark Mode</button>
     </div>
-    <div class="resume">
+    <main class="resume">
         <header>
-            <h1><a href="https://github.com/catripilar">Catripilar</a></h1>
-            <p>Based in Brazil</p>
-            <p>Contact: Telegram/Twitter: <a href="https://t.me/catripilar">@catripilar</a></p>
+            <h1><a href="https://github.com/catripilar">Thales Polidoro</a></h1>
+            <p class="headline"><span lang="en">Full-Stack &amp; Blockchain Software Engineer</span><span lang="pt-BR">Engenheiro de Software Full-Stack e Blockchain</span></p>
+            <p><span lang="en">São Paulo, Brazil. Remote (national and international) or on-site in São Paulo.</span><span lang="pt-BR">São Paulo, Brasil. Remoto (nacional e internacional) ou presencial em São Paulo.</span></p>
+            <p class="contact">
+                <a href="https://github.com/catripilar">GitHub</a>
+                <a href="https://www.linkedin.com/in/catripilar/">LinkedIn</a>
+                <a href="https://t.me/catripilar">Telegram</a>
+                <a href="https://x.com/catripilar">X</a>
+                <a href="mailto:polidorothales@gmail.com">Email</a>
+            </p>
+            <p class="downloads">
+                <a href="Thales_Polidoro_Resume_EN.pdf" lang="en" download>Download PDF (English)</a>
+                <a href="Thales_Polidoro_Curriculo_PT-BR.pdf" lang="pt-BR" download>Baixar PDF (português)</a>
+            </p>
         </header>
+
         <section class="about">
-            <h2>About Me</h2>
-            <p class="about-description">I am a Rust developer with over 3 years of experience in developing desktop applications (Windows/Linux/Mac), automation systems, databases, and artificial intelligence. In the past year, I have focused on web3/blockchain projects, working with three types of virtual machines: EVM, SVM, and CVM.</p>
+            <h2><span lang="en">About Me</span><span lang="pt-BR">Sobre mim</span></h2>
+            <p class="about-description"><span lang="en">Software engineer with 4 years of experience building production systems across Web2 and Web3. Started in full-stack development (TypeScript/React, Go, SQL) and expanded into smart contracts on EVM, Solana (SVM) and CosmWasm (CVM). Ships products that remove manual work, cut third-party costs and handle real volume: a staking platform with over $2 million in volume and 50,000+ transactions, a hackathon-winning real-world asset (RWA) protocol, and an internal system that replaced manual spreadsheet reporting. Also works in compliance and on-chain asset recovery (over $35K recovered). Has served as a Tech Lead and is trained in data analysis and quantitative finance.</span><span lang="pt-BR">Engenheiro de software com 4 anos de experiência desenvolvendo sistemas em produção em Web2 e Web3. Começou em desenvolvimento full-stack (TypeScript/React, Go, SQL) e expandiu para contratos inteligentes em EVM, Solana (SVM) e CosmWasm (CVM). Entrega produtos que eliminam trabalho manual, reduzem custos com terceiros e sustentam volume real: uma plataforma de staking com mais de US$ 2 milhões em volume e mais de 50 mil transações, um protocolo de ativos do mundo real (RWA) vencedor de hackathon e um sistema interno que substituiu o registro manual em planilhas. Também atua em compliance e recuperação de ativos on-chain (mais de US$ 35 mil recuperados). Já atuou como Tech Lead e tem formação em análise de dados e finanças quantitativas.</span></p>
+            <div class="stats"><div class="stat"><span class="stat-num"><span lang="en">$2M+</span><span lang="pt-BR">$2M+</span></span><span class="stat-label"><span lang="en">staking volume on InjStaking</span><span lang="pt-BR">de volume de staking no InjStaking</span></span></div><div class="stat"><span class="stat-num"><span lang="en">50K+</span><span lang="pt-BR">50K+</span></span><span class="stat-label"><span lang="en">on-chain transactions</span><span lang="pt-BR">transações on-chain</span></span></div><div class="stat"><span class="stat-num"><span lang="en">$35K+</span><span lang="pt-BR">$35K+</span></span><span class="stat-label"><span lang="en">assets recovered as a freelancer</span><span lang="pt-BR">em ativos recuperados como freelancer</span></span></div><div class="stat"><span class="stat-num"><span lang="en">Winner</span><span lang="pt-BR">Vencedor</span></span><span class="stat-label"><span lang="en">Reinventa Hackathon, Cabo Verde</span><span lang="pt-BR">Hackathon Reinventa, Cabo Verde</span></span></div></div>
         </section>
-        <section class="projects">
-            <h2>Highlighted Projects</h2>
-            <div class="project">
-                <h3><a href="https://crypto-verso.vercel.app/">CryptoVerso</a></h3>
-                <p class="project-description">A web3 EVM project developed for direct integration between media applications (Discord/Telegram) and blockchain, enabling new usage possibilities between applications.</p>
-            </div>
-            <div class="project">
-                <h3><a href="https://x.com/SeterniaRealms">Seternia-Realms</a></h3>
-                <p class="project-description">A project developed on SVM for building an interactive game universe with "only possible in Solana" features. Presented at BlockchainRio, it has been widely praised and is forming partnerships with major network players due to its innovative ideas and unique functionalities.</p>
-            </div>
-            <div class="project">
-                <h3><a href="https://injscan.com/contract/inj1m5kawhjx5cc2xggm090tm8px3pw60crcltg5kk/">InjStaking</a></h3>
-                <p class="project-description">A project developed on CVM that allows users to stake NFTs to earn tokens, which are automatically distributed by the contract, fully customizable for new collections and rewards.</p>
-            </div>
-            <div class="project">
-                <h3><a href="https://oria-site.vercel.app/">OriaFinance</a></h3>
-                <p class="project-description">Oria Finance is a Web3 infrastructure company building the "operating system for on-chain nations."  Built exclusively on to RWAs.</p>
-            </div>
+
+        <section class="experience">
+            <h2><span lang="en">Experience</span><span lang="pt-BR">Experiência</span></h2>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Blockchain Engineer</span><span lang="pt-BR">Engenheiro Blockchain</span></h3>
+                    <span class="period">2025 – 2026</span>
+                </div>
+                <p class="org"><span lang="en"><a href="https://oria-site.vercel.app/" target="_blank" rel="noopener">Oria Finance</a> <span class="where">· Solana (SVM)</span></span><span lang="pt-BR"><a href="https://oria-site.vercel.app/" target="_blank" rel="noopener">Oria Finance</a> <span class="where">· Solana (SVM)</span></span></p>
+                <p class="stack">TypeScript, Rust</p>
+                <ul class="job-points" lang="en"><li>Contributed to an RWA infrastructure protocol on Solana, described as the “operating system for on-chain nations”, aligning on-chain asset architecture with institutional and regulatory requirements</li><li>Tokenization of real-world assets such as land and commercial establishments as income-generating assets, tradable internationally at near-zero cost and aimed at low-infrastructure regions</li><li>Winner of the Reinventa Hackathon (Cabo Verde) by demonstrating the issuance of securities and asset-backed tokens with direct on-chain backing</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Contribuí para um protocolo de infraestrutura de RWA na Solana, descrito como o “sistema operacional para nações on-chain”, alinhando a arquitetura de ativos on-chain a requisitos institucionais e regulatórios</li><li>Tokenização de ativos do mundo real, como terrenos e estabelecimentos comerciais, como geradores de renda, negociáveis internacionalmente a custo quase zero e voltados a regiões de baixa infraestrutura</li><li>Vencedor do Hackathon Reinventa (Cabo Verde) ao demonstrar a emissão de títulos e tokens lastreados em ativos, com lastro direto em blockchain</li></ul>
+            </article>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Blockchain Consultant (Compliance)</span><span lang="pt-BR">Consultor Blockchain (Compliance)</span></h3>
+                    <span class="period">Freelance</span>
+                </div>
+                <p class="org"><span lang="en">Freelance <span class="where">· Compliance &amp; asset recovery</span></span><span lang="pt-BR">Freelance <span class="where">· Compliance e recuperação de ativos</span></span></p>
+                
+                <ul class="job-points" lang="en"><li>Recovered over $15K from a hacked wallet through smart management and manipulation of a contract, returning the funds to the owner</li><li>Faced with a production error at Grass in which several wallets held incorrect values, created a method that I used to actively rescue over $20K</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Recuperei mais de US$ 15 mil de uma carteira hackeada por meio do gerenciamento inteligente e da manipulação de um contrato, devolvendo os fundos ao dono</li><li>Diante de um erro em produção na Grass, em que várias carteiras tinham valores incorretos, criei um método com o qual resgatei ativamente mais de US$ 20 mil</li></ul>
+            </article>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Tech Lead</span><span lang="pt-BR">Tech Lead</span></h3>
+                    <span class="period">2024 – 2025</span>
+                </div>
+                <p class="org"><span lang="en"><a href="https://x.com/DevDegens" target="_blank" rel="noopener">DevDegens (software house)</a> <span class="where">· <a href="https://injscan.com/contract/inj1m5kawhjx5cc2xggm090tm8px3pw60crcltg5kk/" target="_blank" rel="noopener">InjStaking</a> &amp; Injective ecosystem</span></span><span lang="pt-BR"><a href="https://x.com/DevDegens" target="_blank" rel="noopener">DevDegens (software house)</a> <span class="where">· <a href="https://injscan.com/contract/inj1m5kawhjx5cc2xggm090tm8px3pw60crcltg5kk/" target="_blank" rel="noopener">InjStaking</a> e ecossistema Injective</span></span></p>
+                <p class="stack">TypeScript, Rust (CosmWasm)</p>
+                <ul class="job-points" lang="en"><li>Led technical delivery as Tech Lead at DevDegens, building products on a new blockchain ecosystem</li><li>Developed InjStaking, a customizable NFT staking smart contract that manages collectibles and monetary assets for multiple communities, with automated, rule-based reward distribution adaptable to different collections</li><li>The platform generated over $2 million in volume and 50,000+ transactions</li><li>Built several other projects for the same platform, including KIRA</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Liderei a entrega técnica como Tech Lead na DevDegens, construindo produtos em um novo ecossistema blockchain</li><li>Desenvolvi o InjStaking, contrato inteligente customizável de staking de NFTs que gerencia colecionáveis e ativos monetários de várias comunidades, com distribuição automática de recompensas baseada em regras e adaptável a diferentes coleções</li><li>A plataforma gerou mais de US$ 2 milhões em volume e mais de 50 mil transações</li><li>Construí diversos outros projetos para a mesma plataforma, incluindo o KIRA</li></ul>
+            </article>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Blockchain Engineer</span><span lang="pt-BR">Engenheiro Blockchain</span></h3>
+                    <span class="period">2023 – 2024</span>
+                </div>
+                <p class="org"><span lang="en"><a href="https://x.com/SeterniaRealms" target="_blank" rel="noopener">Seternia-Realms</a> <span class="where">· Solana (SVM)</span></span><span lang="pt-BR"><a href="https://x.com/SeterniaRealms" target="_blank" rel="noopener">Seternia-Realms</a> <span class="where">· Solana (SVM)</span></span></p>
+                <p class="stack">TypeScript, Rust</p>
+                <ul class="job-points" lang="en"><li>Moved from EVM to the Solana ecosystem, building an interactive on-chain gaming universe on the high-throughput “Only Possible on Solana” (OPOS) architecture</li><li>Selected to present at BlockchainRio, earning industry recognition and strategic partnerships with major network players</li><li>Active member of Superteam (Solana ecosystem), collaborating with decentralized engineering teams</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Migrei da EVM para o ecossistema Solana, desenvolvendo um universo de jogos on-chain interativo sobre a arquitetura de alto throughput “Only Possible on Solana” (OPOS)</li><li>Selecionado para apresentar no BlockchainRio, com reconhecimento do setor e parcerias estratégicas com grandes players da rede</li><li>Membro ativo da Superteam (ecossistema Solana), colaborando com times de engenharia descentralizados</li></ul>
+            </article>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Web3 Developer</span><span lang="pt-BR">Desenvolvedor Web3</span></h3>
+                    <span class="period">2023 – 2024</span>
+                </div>
+                <p class="org"><span lang="en"><a href="https://crypto-verso.vercel.app/" target="_blank" rel="noopener">CryptoVerso</a> <span class="where">· Ethereum (EVM)</span></span><span lang="pt-BR"><a href="https://crypto-verso.vercel.app/" target="_blank" rel="noopener">CryptoVerso</a> <span class="where">· Ethereum (EVM)</span></span></p>
+                <p class="stack">JavaScript, Solidity</p>
+                <ul class="job-points" lang="en"><li>Started a Web3 career by building an NFT issuer to manage solo and shared communities, where each NFT works as an access ticket</li><li>Simplified community access management and removed the cost of third-party billing platforms</li><li>Built an integration layer connecting Discord and Telegram to EVM smart contracts, automating user interactions and on-chain execution</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Início da carreira em Web3: criei um emissor de NFTs para gerenciar comunidades individuais e compartilhadas, em que cada NFT funciona como um ticket de acesso</li><li>Simplifiquei a gestão de acesso às comunidades e eliminei o custo com plataformas de terceiros para cobrança</li><li>Construí uma camada de integração conectando Discord e Telegram a contratos inteligentes EVM, automatizando interações de usuários e execuções on-chain</li></ul>
+            </article>
+            <article class="job">
+                <div class="job-head">
+                    <h3><span lang="en">Full-Stack Developer</span><span lang="pt-BR">Desenvolvedor Full-Stack</span></h3>
+                    <span class="period">2022 – 2023</span>
+                </div>
+                <p class="org"><span lang="en">Polizel Impressoras</span><span lang="pt-BR">Polizel Impressoras</span></p>
+                <p class="stack">TypeScript, React, Go</p>
+                <ul class="job-points" lang="en"><li>Built a service-management system where technicians log service calls and report the full process: React/TypeScript front end, Go server, and a database that stores every record in a detailed, identifiable way</li><li>Replaced manual entry in the company’s Excel spreadsheets, saving at least 1 hour on activities that were previously recorded by hand</li></ul>
+                <ul class="job-points" lang="pt-BR"><li>Construí um sistema de gestão de atendimentos em que os técnicos registram os chamados e relatam todo o processo: front-end em React/TypeScript, servidor em Go e banco de dados que armazena cada registro de forma detalhada e identificável</li><li>Substituí o lançamento manual nas planilhas Excel da empresa, economizando pelo menos 1 hora nas atividades que antes eram registradas à mão</li></ul>
+            </article>
         </section>
+
         <section class="skills">
-            <h2>Soft Skills</h2>
-            <ul>
-                <li>Teamwork: Ensuring a friendly development environment</li>
-                <li>Task Detailing: Providing detailed descriptions of tasks executed daily</li>
-                <li>Clarifying Project Nuances: To avoid misunderstandings between parties</li>
-            </ul>
+            <h2><span lang="en">Skills</span><span lang="pt-BR">Habilidades</span></h2>
+            <dl class="skill-list"><div class="skill-row"><dt><span lang="en">Languages</span><span lang="pt-BR">Linguagens</span></dt><dd><span lang="en">Rust, TypeScript, JavaScript, Go, Solidity, SQL, HTML/CSS</span><span lang="pt-BR">Rust, TypeScript, JavaScript, Go, Solidity, SQL, HTML/CSS</span></dd></div><div class="skill-row"><dt><span lang="en">Full-Stack &amp; Backend</span><span lang="pt-BR">Full-Stack e Backend</span></dt><dd><span lang="en">React, backend services in Go, database architecture, process automation, cross-platform desktop applications (Windows, Linux, macOS)</span><span lang="pt-BR">React, serviços backend em Go, arquitetura de banco de dados, automação de processos, aplicações desktop multiplataforma (Windows, Linux, macOS)</span></dd></div><div class="skill-row"><dt><span lang="en">Blockchain</span><span lang="pt-BR">Blockchain</span></dt><dd><span lang="en">Solana (SVM), Ethereum / Polygon (EVM), Injective / CosmWasm (CVM), smart contracts, token and NFT logic, automated token distribution, on-chain indexing and automation, RWA tokenization</span><span lang="pt-BR">Solana (SVM), Ethereum / Polygon (EVM), Injective / CosmWasm (CVM), contratos inteligentes, lógica de tokens e NFTs, distribuição automatizada de tokens, indexação e automação on-chain, tokenização de RWA</span></dd></div><div class="skill-row"><dt><span lang="en">Data &amp; Quantitative Analysis</span><span lang="pt-BR">Dados e Análise Quantitativa</span></dt><dd><span lang="en">Statistical inference, probabilistic modeling, financial data analysis, capital management</span><span lang="pt-BR">Inferência estatística, modelagem probabilística, análise de dados financeiros, gestão de capital</span></dd></div><div class="skill-row"><dt><span lang="en">AI &amp; Integrations</span><span lang="pt-BR">IA e Integrações</span></dt><dd><span lang="en">AI integration, off-chain/on-chain integration layers, Discord and Telegram automation</span><span lang="pt-BR">Integração com IA, camadas de integração off-chain/on-chain, automação com Discord e Telegram</span></dd></div><div class="skill-row"><dt><span lang="en">Leadership &amp; Collaboration</span><span lang="pt-BR">Liderança e Colaboração</span></dt><dd><span lang="en">Technical leadership, granular task breakdown, clear communication of complex technical topics, transparent remote work with distributed teams</span><span lang="pt-BR">Liderança técnica, detalhamento granular de tarefas, comunicação clara de temas técnicos complexos, trabalho remoto transparente com times distribuídos</span></dd></div></dl>
+            <h3 class="sub"><span lang="en">Soft Skills</span><span lang="pt-BR">Soft Skills</span></h3>
+            <ul><li><span lang="en">Teamwork: Ensuring a friendly development environment</span><span lang="pt-BR">Trabalho em equipe: manter um ambiente de desenvolvimento amigável</span></li><li><span lang="en">Task detailing: Providing detailed descriptions of tasks executed daily</span><span lang="pt-BR">Detalhamento de tarefas: descrever com precisão as tarefas executadas no dia a dia</span></li><li><span lang="en">Clarifying project nuances: Avoiding misunderstandings between parties</span><span lang="pt-BR">Clareza nos detalhes do projeto: evitar mal-entendidos entre as partes</span></li></ul>
         </section>
+
+        <section class="education">
+            <h2><span lang="en">Education</span><span lang="pt-BR">Formação</span></h2>
+            <dl class="skill-list"><div class="skill-row"><dt>QuantGuild</dt><dd><span lang="en">Data analysis for financial operations and capital management through probabilistic study</span><span lang="pt-BR">Análise de dados voltada a operações financeiras e gestão de capital por meio de estudo probabilístico</span></dd></div><div class="skill-row"><dt>DIO Academy</dt><dd><span lang="en">Web development and data analysis through statistical inference</span><span lang="pt-BR">Desenvolvimento web e análise de dados por inferência estatística</span></dd></div><div class="skill-row"><dt>DIO Bootcamps</dt><dd><span lang="en">Fullstack Web (Impulso, MRV, Take Blip), .NET (Grupo GFT) and Quality Assurance (everis)</span><span lang="pt-BR">Fullstack Web (Impulso, MRV, Take Blip), .NET (Grupo GFT) e Quality Assurance (everis)</span></dd></div></dl>
+        </section>
+
         <div class="superteam-member">
-            <a href="https://solscan.io/token/WfBu1JMCF4TndZwwEizAXTWw9ZiFuocTCdXpwNGmdFX" target="_blank">SUPERTEAM MEMBER</a>
+            <a href="https://solscan.io/token/WfBu1JMCF4TndZwwEizAXTWw9ZiFuocTCdXpwNGmdFX" target="_blank" rel="noopener">SUPERTEAM MEMBER</a>
         </div>
-    </div>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>
